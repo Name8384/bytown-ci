@@ -1,0 +1,5 @@
+Q1: The job package has needs: test to make sure that all tests pass before building the image. If one test job fails, then the package job will be skipped.
+
+Q2: The difference between Continuous Delivery and Continuous Deployment is that Continuous Delivery automatically prepares code for release but normally requires someone to approve the production release. While Continuous Deployment automatically deploys successful changes to production without requiring someone to approve the release.
+
+Q3: GitHub Actions is built into GitHub, while Jenkins is a separate automation server that can be self-hosted. A company may choose Jenkins over GitHub Actions because it provides more control over its build environment and allows greater customization.
